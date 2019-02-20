@@ -42,8 +42,8 @@
     gradient = lambda beta: np.transpose(R)
     vce = pd.DataFrame(
         nlcom.vce(reg, gradient=gradient),
-        index=reg.x_cols,
-        columns=reg.x_cols)
+        index=['theta_1', 'theta_2'],
+        columns=['theta_1', 'theta_2'])
     print(vce)
     ```
 
