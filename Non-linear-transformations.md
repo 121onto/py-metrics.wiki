@@ -8,16 +8,8 @@
     import pandas as pd
     import numpy as np
 
-    from py_metrics import caches, Reg
-
-    from __future__ import print_function
-    from __future__ import absolute_import
-    from __future__ import division
-
-    import pandas as pd
-    import numpy as np
-
-    from py_metrics import caches, Reg
+    from py_metrics import caches
+    from py_metrics.regress import Reg
 
     frame = pd.read_csv(caches.data_path('cps09mar.txt'))
 
@@ -37,7 +29,7 @@
     y = 'log(wage)'
     x = ['education', 'experience', 'experience^2/100', 'intercept']
 
-    reg = base.Reg(x, y)
+    reg = Reg(x, y)
     reg.fit(frame)
     reg.summarize()
     ```
