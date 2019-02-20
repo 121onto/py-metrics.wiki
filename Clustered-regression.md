@@ -9,7 +9,7 @@
     import pandas as pd
     import numpy as np
 
-    from py_metrics import caches, 
+    from py_metrics import caches
     from py_metrics.regress import Cluster
 
     frame = pd.read_csv(caches.data_path('ddk2011.txt'))
