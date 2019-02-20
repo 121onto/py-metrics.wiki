@@ -8,7 +8,7 @@
     import pandas as pd
     import numpy as np
 
-    from py_metrics import caches
+    from py_metrics import caches, nlcom
     from py_metrics.regress import Reg
 
     frame = pd.read_csv(caches.data_path('cps09mar.txt'))
